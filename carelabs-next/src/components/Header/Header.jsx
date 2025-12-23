@@ -105,7 +105,7 @@ const Header = ({navbarData}) => {
 
   return (
     <>
-      <div className="headCvr w-full h-[80px] flex items-center justify-center navbar-shadow fixed top-0 z-50 header-background">
+      <div className="headCvr w-full h-[80px] flex items-center justify-center navbar-shadow fixed top-0 z-50 header-background1 bg-red-200">
         <div className="header w-full  h-full flex items-center justify-between lg:justify-center  2xl:p-3 ">
           <div className="logos  flex items-center justify-center w-[50%] sm:w-[40%] lg:w-[22%]">
             <Link href={currentLocale ? `/${currentLocale}/` : "/"}>
